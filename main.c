@@ -1,0 +1,19 @@
+#define _CRT_SECURE_NO_WARNINGS
+#include <stdio.h>
+#ifdef _WIN32
+#include <windows.h>
+#endif
+
+int main(void)
+{
+#ifdef _WIN32
+    SetConsoleOutputCP(CP_UTF8);
+#endif
+    puts("      /\\");
+    puts("     /  \\");
+    puts("    /____\\");
+    puts("    | [] |");
+    puts("    |  __|");
+    puts("    |__|_|");
+    return 0;
+}
